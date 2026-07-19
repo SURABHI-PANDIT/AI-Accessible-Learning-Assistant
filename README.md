@@ -1,50 +1,74 @@
-# Welcome to your Expo app 👋
+# AI Accessible Learning Assistant
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## Overview
 
-## Get started
+AI Accessible Learning Assistant is a React Native (Expo) application designed to make educational content more accessible for learners with different learning needs. The application uses AI to simplify complex text, explain visual content, and provide audio support, helping improve understanding while reducing cognitive load.
 
-1. Install dependencies
+## Problem Statement
 
-   ```bash
-   npm install
-   ```
+Many students, especially those with dyslexia, visual impairments, or low literacy levels, struggle to understand complex educational material. Traditional learning resources often present information in formats that are difficult to read or inaccessible. This creates barriers to learning and reduces educational inclusion.
 
-2. Start the app
+## Solution
 
-   ```bash
-   npx expo start
-   ```
+The AI Accessible Learning Assistant transforms educational content into multiple accessible formats. Users can choose a learning mode based on their needs, allowing them to better understand information through simplified text, audio narration, and AI-powered visual explanations.
 
-In the output, you'll find options to open the app in a
+## Features
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- 📖 Read with AI – Simplifies complex educational text into easy-to-understand language.
+- 🔊 Listen & Learn – Converts educational content into speech for auditory learning.
+- 🖼️ Visual Learning – Generates AI explanations for images and visual content.
+- ♿ Accessible user interface designed with simplicity and ease of navigation.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## AI Integration
 
-## Get a fresh project
+The application uses AI to:
 
-When you're ready, run:
+- Simplify educational text.
+- Generate explanations for visual content.
+- Improve accessibility through intelligent content processing.
+
+## Tech Stack
+
+- React Native
+- Expo
+- TypeScript
+- Expo Router
+- Groq API (Llama 3.3 70B Versatile)
+- Expo Speech
+- AsyncStorage
+
+## Project Structure
+
+- `app/` – Application screens
+- `components/` – Reusable UI components
+- `services/` – AI integration services
+- `assets/` – Images and application assets
+
+## Setup Instructions
+
+1. Clone the repository.
+2. Install dependencies:
 
 ```bash
-npm run reset-project
+npm install
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+3. Start the Expo development server:
 
-## Learn more
+```bash
+npx expo start
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+4. Scan the QR code using Expo Go or run the application on an Android emulator.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## Future Improvements
 
-## Join the community
+- PDF and PowerPoint content extraction
+- Offline AI capabilities
+- Multiple language support
+- Personalized learning history
+- Cloud synchronization
 
-Join our community of developers creating universal apps.
+## License
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+This project was developed as part of an AI Hackathon 2026.
